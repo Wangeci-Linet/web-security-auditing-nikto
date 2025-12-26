@@ -1,0 +1,19 @@
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Nikto temporary and output files
+# This ignores local scan reports so you only upload the ones you choose to
+*.htm
+*.html
+*.csv
+*.txt
+!IP_list.txt
+!README.md
+
+# Kali Linux / Mousepad swap files
+*.swp
+*~
+
+# Metasploit/Tool logs
+*.log
